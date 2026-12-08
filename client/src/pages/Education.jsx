@@ -15,7 +15,7 @@ export default function Education() {
       <>
         <h2>{q.title}</h2>
         <p>{q.description}</p>
-        <p className="dates">Completed {new Date(q.completion).toLocaleDateString()}</p>
+        <p className="dates">Completed {new Date(q.completion).toLocaleDateString(undefined, { timeZone: "UTC" })}</p>
         <p>{q.firstname} {q.lastname} · {q.email}</p>
       </>
     )} />

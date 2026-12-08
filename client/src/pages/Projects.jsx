@@ -20,7 +20,7 @@ export default function Projects() {
           {image && <Img src={image} alt={p.title} />}
           <h2>{p.title}</h2>
           <p>{p.description}</p>
-          <p className="dates">Completed {new Date(p.completion).toLocaleDateString()}</p>
+          <p className="dates">Completed {new Date(p.completion).toLocaleDateString(undefined, { timeZone: "UTC" })}</p>
           <p>{p.firstname} {p.lastname} · {p.email}</p>
         </>
       );

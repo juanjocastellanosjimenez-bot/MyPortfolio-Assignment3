@@ -10,4 +10,12 @@ export default defineConfig({
       "/auth": "http://localhost:3000",
     },
   },
+  // Unit tests (Vitest + React Testing Library) run in a simulated browser (jsdom).
+  test: {
+    environment: "jsdom",
+    globals: true,
+    setupFiles: "./src/test/setup.js",
+    css: false,
+    include: ["src/**/*.test.{js,jsx}"],
+  },
 });

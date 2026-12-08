@@ -4,7 +4,7 @@ import Img from "../components/Img.jsx";
 export default function About() {
   return (
     <section className="about">
-      <Img className="portrait" src={profile.photo} alt={`Portrait of ${profile.legalName}`} />
+      <Img eager className="portrait" src={profile.photo} alt={`Portrait of ${profile.legalName}`} />
       <div>
         <h1>{profile.legalName}</h1>
         <p>{profile.bio}</p>
