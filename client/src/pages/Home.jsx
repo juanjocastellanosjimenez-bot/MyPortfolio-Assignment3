@@ -9,6 +9,7 @@ export default function Home() {
       {state?.sender && <p className="notice" role="status">Thanks {state.sender}, your message was captured.</p>}
       <h1>Hi, I'm {profile.firstName}.<br />{profile.headline}</h1>
       <p className="mission"><strong>Mission:</strong> {profile.mission}</p>
+      <p>Currently building full stack apps with React, Node and MongoDB.</p>
       <div className="actions">
         <Link className="btn" to="/about">Meet me</Link>
         <Link className="btn ghost" to="/projects">See my projects</Link>
